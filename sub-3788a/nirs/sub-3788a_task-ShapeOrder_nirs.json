@@ -1,0 +1,9 @@
+{
+  "TaskName": "ShapeOrder",
+  "SamplingFrequency": 13.3333,
+  "NIRSChannelCount": 240,
+  "NIRSSourceOptodeCount": 24,
+  "NIRSDetectorOptodeCount": 24,
+  "RecordingDuration": 470.7,
+  "RecordingType": "continuous"
+}

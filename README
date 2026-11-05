@@ -1,0 +1,58 @@
+# Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+This project seeks to undertake a secondary analysis of data reported by Baek et al. (2022) in the Journal of Cognitive Neuroscience. The dataset consists of fNIRS data collected from 34 infants (5 – 7 months) whilst they completed a visual task where videos of temporally predictable or [...]
+
+## Source
+
+- Repository: osf (osf:zuprx)
+- Dataset DOI: https://doi.org/10.17605/osf.io/zuprx
+- URL: https://osf.io/zuprx
+- Creators (repository metadata): Emberson, Lauren; Fiske, Abigail
+- Publication year: 2024
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+- Associated paper: doi:10.31234/osf.io/h5znx (Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches) [paper link (confirmed, repo;reverse;title)]
+
+## Contents of this copy
+
+- Recordings converted: 15 of 15 selected (nirs files in the release); subjects: 15; total duration: 1.887 h.
+- fNIRS recording files found by the census, by format: {'nirs': 15}. Only the nirs files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'mat': 81, 'csv': 74, 'ds_store': 64, 'fig': 43, 'm': 37, 'sd': 25, 'jpg': 22, 'png': 14, 'pdf': 10, 'nii': 8, 'docx': 2, 'xlsx': 1}. They stay available from the source repository.
+- Only infants with a Homer .nirs file are converted (15 of 33 listed in participant_data.xlsx). Two infants have only the Hitachi ETG raw .TXT export, others only probe-position files or a ShapeOrder_1.mat; the Data/model folder (head-model digitisation and one model .nirs recording) is excluded. Analysis .mat/.fig/.csv files, MATLAB scripts and figures stay at the source.
+- Tasks (BIDS task labels): ShapeOrder.
+- Wavelengths (census, nm): 780; 805; 830.
+- Signal type (census): Hb concentration (Homer procResult/dc); raw CW intensity (Homer .nirs d).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 3600}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 15 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
+- Source description: infants aged 5-7 months (34 infants in the original study of Baek et al. 2022), visual task with temporally predictable or unpredictable videos; no per-infant age or sex is given in the release.
+- The source participant_data.xlsx gives per-infant trial inclusion (trial indices, original and retained trial counts, percent included) for 33 infants; it is not carried into participants.tsv.
+
+## Conversion
+
+- Homer .nirs files (MATLAB) were written to SNIRF 1.1: raw intensity `d` -> dataTimeSeries (dataType 1), `t` -> time, SD.MeasList -> measurementList, SD.Lambda -> wavelengths, SD.SrcPos/DetPos -> probe positions when non-zero, `s` onsets -> stim groups (CondNames when present). Durations are not stored in Homer `s`, so events.tsv duration is n/a.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 15 of 15 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: Homer .nirs MATLAB v5; aux channels in the source (.nirs aux) are not converted; procResult (processed output) in the source is not converted.
+
+## Optode positions
+
+- Positions stored in the source files were kept as they are (dimensions seen: [3]). The coordinate frame is not stated in the files, so coordsystem.json says Other.
+- Census position class: (b) 3D positions, subject/unstated frame.
+
+## Events
+
+- 240 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- trial_type condition_1 and condition_2 are the Homer stim columns of the source files (no condition names stored); the source description and the Baek et al. (2022) paper included in the release describe the predictable and unpredictable video conditions.
+
+## Known gaps
+
+- 18 of the 33 infants in participant_data.xlsx have no .nirs file in the release and are not in this copy (2 have Hitachi .TXT raw exports that the converter cannot read yet)..
+

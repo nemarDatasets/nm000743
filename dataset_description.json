@@ -1,0 +1,30 @@
+{
+  "Name": "Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Emberson, Lauren",
+    "Fiske, Abigail"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17605/osf.io/zuprx",
+    "https://osf.io/zuprx",
+    "https://doi.org/10.31234/osf.io/h5znx"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "9e7e522ee7",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.17605/osf.io/zuprx",
+      "URL": "https://osf.io/zuprx"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.31234/osf.io/h5znx)."
+}
