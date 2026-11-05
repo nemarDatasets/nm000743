@@ -1,0 +1,73 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Emberson, Lauren": {
+      "orcid": "0000-0002-2374-6580"
+    },
+    "Fiske, Abigail": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/zuprx",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.31234/osf.io/h5znx",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000743",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000743",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "176 MB (16 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Infant functional near-infrared spectroscopy (fNIRS) recordings from a secondary analysis of data originally reported by Baek et al. (2022). Infants aged 5-7 months viewed videos with temporally predictable or unpredictable structure. The dataset supports evaluation of alternative analytical approaches for background and task-based functional connectivity in infant fNIRS. This copy contains 15 infants' recordings converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "fNIRS was recorded at wavelengths of 780, 805 and 830 nm during a visual task (ShapeOrder) with predictable and unpredictable video conditions. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling, and stimulus onsets were stored as events.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "infant"
+    },
+    {
+      "term": "functional connectivity"
+    },
+    {
+      "term": "visual perception"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "predictability"
+    }
+  ],
+  "source_hash": "06a2e0ccba0e6d81a25978b77cbab54292ea10e2ddf3087d20b2e6e6bc43c850"
+}
