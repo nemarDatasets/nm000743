@@ -1,4 +1,4 @@
-# Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches
+# Infant fNIRS background functional connectivity (Fiske and Emberson 2024)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -56,3 +56,10 @@ This project seeks to undertake a secondary analysis of data reported by Baek et
 
 - 18 of the 33 infants in participant_data.xlsx have no .nirs file in the release and are not in this copy (2 have Hitachi .TXT raw exports that the converter cannot read yet)..
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/osf_zuprx/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
+- Paper (not included as PDF: licence/availability): https://doi.org/10.31234/osf.io/h5znx

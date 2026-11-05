@@ -1,0 +1,18 @@
+{
+ "id": "osf_zuprx",
+ "cid": "osf:zuprx",
+ "decision": "convert",
+ "reason": "",
+ "family": "homer_nirs",
+ "fam_order": "2",
+ "hours": "2.05",
+ "participants": "15",
+ "format": "nirs",
+ "device": "unknown",
+ "licence": "CC-BY-4.0",
+ "size_gb": "2.23",
+ "n_files": "142",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/osf/zuprx",
+ "title": "Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches"
+}

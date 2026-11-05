@@ -1,0 +1,19 @@
+{
+ "formats": [
+  "nirs"
+ ],
+ "exclude_regex": "/model/",
+ "task": "ShapeOrder",
+ "subject_regex": "ShapeOrder_(\\d+[a-z])\\.nirs$",
+ "subjects_expected": 15,
+ "subjects_evidence": "15 infant folders hold a ShapeOrder_<code>.nirs file; the 16th .nirs is in Data/model/ (head-model digitisation folder, not in participant_data.xlsx, which lists 33 infant codes); census measured 15 participants.",
+ "participants_note": [
+  "Source description: infants aged 5-7 months (34 infants in the original study of Baek et al. 2022), visual task with temporally predictable or unpredictable videos; no per-infant age or sex is given in the release.",
+  "The source participant_data.xlsx gives per-infant trial inclusion (trial indices, original and retained trial counts, percent included) for 33 infants; it is not carried into participants.tsv."
+ ],
+ "events_note": "trial_type condition_1 and condition_2 are the Homer stim columns of the source files (no condition names stored); the source description and the Baek et al. (2022) paper included in the release describe the predictable and unpredictable video conditions.",
+ "not_converted_note": "Only infants with a Homer .nirs file are converted (15 of 33 listed in participant_data.xlsx). Two infants have only the Hitachi ETG raw .TXT export, others only probe-position files or a ShapeOrder_1.mat; the Data/model folder (head-model digitisation and one model .nirs recording) is excluded. Analysis .mat/.fig/.csv files, MATLAB scripts and figures stay at the source.",
+ "known_gaps": [
+  "18 of the 33 infants in participant_data.xlsx have no .nirs file in the release and are not in this copy (2 have Hitachi .TXT raw exports that the converter cannot read yet)."
+ ]
+}

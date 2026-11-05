@@ -1,0 +1,16 @@
+file	subject	n_channels	layout_sig	sci_median	cardiac_frac_median	pct_channels_flat_gt50	pct_channels_nan_gt50	pct_channels_saturated_gt5	log10_median_sd	z_sci_median	z_cardiac_frac_median	z_log10_median_sd
+sub-2342b/nirs/sub-2342b_task-ShapeOrder_nirs.snirf	2342b	240	e4b9627a45c4	0.998389	0.0830843	0.0	0.0	0.0	0.691411	0.12	1.09	2.2
+sub-2986b/nirs/sub-2986b_task-ShapeOrder_nirs.snirf	2986b	240	e4b9627a45c4	0.993688	0.123983	1.25	0.0	0.0	0.848294	0.02	2.72	2.84
+sub-3179a/nirs/sub-3179a_task-ShapeOrder_nirs.snirf	3179a	240	e4b9627a45c4	0.988598	0.0286468	0.0	0.0	0.0	0.215466	-0.08	-1.08	0.26
+sub-3214a/nirs/sub-3214a_task-ShapeOrder_nirs.snirf	3214a	240	e4b9627a45c4	0.978632	0.0529325	0.0	0.0	1.67	0.308292	-0.28	-0.11	0.64
+sub-3238b/nirs/sub-3238b_task-ShapeOrder_nirs.snirf	3238b	240	e4b9627a45c4	0.9935	0.0681493	1.25	0.0	0.83	0.260327	0.02	0.5	0.44
+sub-3285a/nirs/sub-3285a_task-ShapeOrder_nirs.snirf	3285a	240	e4b9627a45c4	0.996565	0.180359	0.0	0.0	0.0	-0.0133225	0.08	4.97	-0.67
+sub-3412a/nirs/sub-3412a_task-ShapeOrder_nirs.snirf	3412a	240	e4b9627a45c4	0.944699	0.0368474	2.5	0.0	0.0	0.283878	-0.96	-0.75	0.54
+sub-3506a/nirs/sub-3506a_task-ShapeOrder_nirs.snirf	3506a	240	e4b9627a45c4	0.992471	0.0701253	0.0	0.0	0.0	-0.296849	0.0	0.58	-1.83
+sub-3507a/nirs/sub-3507a_task-ShapeOrder_nirs.snirf	3507a	240	e4b9627a45c4	0.980901	0.0557	0.0	0.0	0.0	0.0607979	-0.23	0.0	-0.37
+sub-3514a/nirs/sub-3514a_task-ShapeOrder_nirs.snirf	3514a	240	e4b9627a45c4	0.997213	0.0726041	1.25	0.0	0.0	0.152226	0.09	0.67	0.0
+sub-3529a/nirs/sub-3529a_task-ShapeOrder_nirs.snirf	3529a	240	e4b9627a45c4	0.997509	0.0703245	0.0	0.0	1.25	-0.0883093	0.1	0.58	-0.98
+sub-3623a/nirs/sub-3623a_task-ShapeOrder_nirs.snirf	3623a	240	e4b9627a45c4	0.976547	0.033702	0.0	0.0	0.0	-0.17294	-0.32	-0.88	-1.32
+sub-3788a/nirs/sub-3788a_task-ShapeOrder_nirs.snirf	3788a	240	e4b9627a45c4	0.996688	0.05426	0.0	0.0	0.0	0.23345	0.08	-0.06	0.33
+sub-3893a/nirs/sub-3893a_task-ShapeOrder_nirs.snirf	3893a	240	e4b9627a45c4	0.92448	0.0388658	0.0	0.0	0.0	-0.45049	-1.36	-0.67	-2.46
+sub-911c/nirs/sub-911c_task-ShapeOrder_nirs.snirf	911c	240	e4b9627a45c4	0.764785	0.0208076	1.25	0.0	0.0	-0.617445	-4.55	-1.39	-3.14
