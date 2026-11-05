@@ -1,12 +1,37 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Infant fNIRS background functional connectivity (Fiske and Emberson 2024)",
+  "description": "Infant functional near-infrared spectroscopy (fNIRS) recordings from 5-7 month old infants who viewed videos with temporally predictable or unpredictable structure. The data are a secondary analysis release (OSF project 'Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches') of the Baek et al. (2022) dataset, used to evaluate alternative analytical approaches to background functional connectivity. This copy contains 15 infants' Homer .nirs recordings (about 1.9 hours in total) converted to BIDS-NIRS in SNIRF format. A related preprint by Fiske and colleagues (doi:10.31234/osf.io/h5znx, 'Systematic exploration of task-based functional connectivity analyses for infant fNIRS data') is cited as a reference.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 780, 805 and 830 nm while infants completed a visual task (ShapeOrder) with predictable or unpredictable videos. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling, and stimulus onsets were stored as events.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Emberson, Lauren": {
       "orcid": "0000-0002-2374-6580"
     },
     "Fiske, Abigail": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "infant"
+    },
+    {
+      "term": "functional connectivity"
+    },
+    {
+      "term": "background functional connectivity"
+    },
+    {
+      "term": "visual perception"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/osf.io/zuprx",
@@ -29,45 +54,32 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "176 MB (16 files)"
+    "2.25 GB (156 files)"
   ],
   "formats": [
+    ".docx",
+    ".fig",
+    ".jpg",
     ".json",
+    ".m",
+    ".mat",
+    ".md",
+    ".nii",
+    ".pdf",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".xlsx",
+    ".zip"
   ],
-  "description": "Infant functional near-infrared spectroscopy (fNIRS) recordings from a secondary analysis of data originally reported by Baek et al. (2022). Infants aged 5-7 months viewed videos with temporally predictable or unpredictable structure. The dataset supports evaluation of alternative analytical approaches for background and task-based functional connectivity in infant fNIRS. This copy contains 15 infants' recordings converted to BIDS-NIRS (SNIRF).",
-  "methods_description": "fNIRS was recorded at wavelengths of 780, 805 and 830 nm during a visual task (ShapeOrder) with predictable and unpredictable video conditions. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling, and stimulus onsets were stored as events.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "infant"
-    },
-    {
-      "term": "functional connectivity"
-    },
-    {
-      "term": "visual perception"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "predictability"
-    }
-  ],
-  "source_hash": "06a2e0ccba0e6d81a25978b77cbab54292ea10e2ddf3087d20b2e6e6bc43c850"
+  "source_hash": "a888777f649b990fe6304e42c8e7c63ddc25c26dca6a3fa789c46ad037e258e5"
 }
