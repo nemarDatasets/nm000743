@@ -5,5 +5,6 @@
   "NIRSSourceOptodeCount": 24,
   "NIRSDetectorOptodeCount": 24,
   "RecordingDuration": 392.85,
-  "RecordingType": "continuous"
+  "RecordingType": "continuous",
+  "Manufacturer": "Shimadzu"
 }

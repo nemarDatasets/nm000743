@@ -63,3 +63,18 @@ This project seeks to undertake a secondary analysis of data reported by Baek et
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
 - Paper (not included as PDF: licence/availability): https://doi.org/10.31234/osf.io/h5znx
+
+## Paper and verification
+
+- Repository record: Emberson, Lauren (first author) (2024). Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches. https://doi.org/10.17605/osf.io/zuprx
+- Association with this dataset: no-paper (data statement: OSF project 'Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data' with scripts and supplementary materials (the P [...]; N: analysis script README: subject list of 33 / deposit 15 sub-* folders; authors: Fiske A, Emberson L / deposit Authors: Emberson, Lauren; Fiske, Abigail).
+- Checked against this deposit at commit e004a8e2963a (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Copy in this deposit: sourcedata/paper/10.17605_osf.io_zuprx.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
+- Agrees (0): none of the checked facts.
+- Filled in from the repository record (1): Manufacturer = Shimadzu in *_nirs.json (15 files) (doi:10.17605/osf.io/zuprx, attached document Supplementary Materials_Fiske&Emberson.docx > Supplementary Materials_Fiske&Emberson.docx, paragraph 172; note: the raw files are Shimadzu text exports (conversion script description)).
+- Stated by the repository record, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (1): participants.population (infants).
+- Disagrees (1): participants.n: deposit 15, repository record 33. The data were kept; see Known issues.
+
+## Known issues
+
+- Paper/report check, participants.n: the repository record states 33 (doi:10.17605/osf.io/zuprx, attached document MATLAB Scripts/READMEShaping BGFC.docx > READMEShaping BGFC.docx, paragraph 16); the deposited data show 15 (match note: subject list of the analysis scripts; the release holds 15). The data were kept as released (raw data are the reference).
