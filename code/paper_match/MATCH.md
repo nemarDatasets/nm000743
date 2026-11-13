@@ -2,7 +2,7 @@
 
 - Repository record: Emberson, Lauren (first author) (2024). Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches. https://doi.org/10.17605/osf.io/zuprx
 - Association: no-paper (data statement: OSF project 'Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data' with scripts and supplementary materials (the P [...]; N: analysis script README: subject list of 33 / deposit 15 sub-* folders; authors: Fiske A, Emberson L / deposit Authors: Emberson, Lauren; Fiske, Abigail).
-- Match made by the facts lane against commit e004a8e2963ac6e24f7b1ddce974a8e4192678c3; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit e004a8e2963a of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).

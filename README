@@ -68,7 +68,7 @@ This project seeks to undertake a secondary analysis of data reported by Baek et
 
 - Repository record: Emberson, Lauren (first author) (2024). Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches. https://doi.org/10.17605/osf.io/zuprx
 - Association with this dataset: no-paper (data statement: OSF project 'Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data' with scripts and supplementary materials (the P [...]; N: analysis script README: subject list of 33 / deposit 15 sub-* folders; authors: Fiske A, Emberson L / deposit Authors: Emberson, Lauren; Fiske, Abigail).
-- Checked against this deposit at commit e004a8e2963a (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Checked against this deposit at commit e004a8e2963a (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Copy in this deposit: sourcedata/paper/10.17605_osf.io_zuprx.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
 - Agrees (0): none of the checked facts.
 - Filled in from the repository record (1): Manufacturer = Shimadzu in *_nirs.json (15 files) (doi:10.17605/osf.io/zuprx, attached document Supplementary Materials_Fiske&Emberson.docx > Supplementary Materials_Fiske&Emberson.docx, paragraph 172; note: the raw files are Shimadzu text exports (conversion script description)).
