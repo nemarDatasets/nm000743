@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Infant fNIRS background functional connectivity (Fiske and Emberson 2024)",
-  "description": "Infant functional near-infrared spectroscopy (fNIRS) recordings from 5-7 month old infants who viewed videos with temporally predictable or unpredictable structure. The data are a secondary analysis release (OSF project 'Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches') of the Baek et al. (2022) dataset, used to evaluate alternative analytical approaches to background functional connectivity. This copy contains 15 infants' Homer .nirs recordings (about 1.9 hours in total) converted to BIDS-NIRS in SNIRF format. A related preprint by Fiske and colleagues (doi:10.31234/osf.io/h5znx, 'Systematic exploration of task-based functional connectivity analyses for infant fNIRS data') is cited as a reference.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 780, 805 and 830 nm while infants completed a visual task (ShapeOrder) with predictable or unpredictable videos. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling, and stimulus onsets were stored as events.",
+  "title": "fNIRS background functional connectivity during a visual predictability task in infants (Fiske and Emberson 2024)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from infants aged 5-7 months who viewed videos with temporally predictable or unpredictable visual sequences. The data support a secondary analysis of background functional connectivity, reusing data originally reported by Baek et al. (2022). This BIDS-NIRS (SNIRF) copy contains 15 infants with Homer .nirs files, recorded at three wavelengths (780, 805, 830 nm).",
+  "methods_description": "fNIRS data were recorded from infants (Shimadzu system, wavelengths 780, 805 and 830 nm) during a visual task with predictable or unpredictable videos. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling, and events were derived from the Homer stimulus onsets.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,13 +23,15 @@
       "term": "functional connectivity"
     },
     {
+      "term": "visual predictability"
+    },
+    {
       "term": "background functional connectivity"
     },
     {
-      "term": "visual perception"
-    },
-    {
-      "term": "SNIRF"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -81,5 +83,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "a888777f649b990fe6304e42c8e7c63ddc25c26dca6a3fa789c46ad037e258e5"
+  "source_hash": "9c3585aae06e5d4a8f41c38d2d9932eaa6e8cf92f070e35a10979c2546efb3e3"
 }
