@@ -1,3 +1,6 @@
+1.0.6
+  - Documented source-inherited out-of-range samples of two recordings in Known issues; signal data were not changed
+
 1.0.5
   - Name changed to "fNIRS background functional connectivity during a visual predictability task in infants (Fiske and Emberson 2024)" (was "Infant fNIRS background functional connectivity (Fiske and Emberson 2024)"); README title updated to match
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
