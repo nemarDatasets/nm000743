@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS background functional connectivity during a visual predictability task in infants (Fiske and Emberson 2024)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from infants aged 5-7 months who viewed videos with temporally predictable or unpredictable visual sequences. The data support a secondary analysis of background functional connectivity, reusing data originally reported by Baek et al. (2022). This BIDS-NIRS (SNIRF) copy contains 15 infants with Homer .nirs files, recorded at three wavelengths (780, 805, 830 nm).",
-  "methods_description": "fNIRS data were recorded from infants (Shimadzu system, wavelengths 780, 805 and 830 nm) during a visual task with predictable or unpredictable videos. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling, and events were derived from the Homer stimulus onsets.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from infants aged 5-7 months who viewed videos with temporally predictable or unpredictable visual sequences. It is a BIDS-NIRS (SNIRF) conversion of a public OSF release supporting a secondary analysis of data originally reported by Baek et al. (2022). The data were used to evaluate alternative analytical approaches to background functional connectivity in infant fNIRS. This copy includes 15 infants with Homer .nirs files.",
+  "methods_description": "Continuous-wave fNIRS was recorded from infants (5-7 months) at 780, 805 and 830 nm during a visual task (ShapeOrder) with predictable and unpredictable videos. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling; stimulus onsets were written to events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -83,5 +83,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "9c3585aae06e5d4a8f41c38d2d9932eaa6e8cf92f070e35a10979c2546efb3e3"
+  "source_hash": "1dec7746f339c8d0ce3968df228a435ba02d89c608b524973c57a7b14b91be76"
 }
