@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "fNIRS background functional connectivity during a visual predictability task in infants (Fiske and Emberson 2024)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from infants aged 5-7 months who viewed videos with temporally predictable or unpredictable visual sequences. It is a BIDS-NIRS (SNIRF) conversion of a public OSF release supporting a secondary analysis of data originally reported by Baek et al. (2022). The data were used to evaluate alternative analytical approaches to background functional connectivity in infant fNIRS. This copy includes 15 infants with Homer .nirs files.",
-  "methods_description": "Continuous-wave fNIRS was recorded from infants (5-7 months) at 780, 805 and 830 nm during a visual task (ShapeOrder) with predictable and unpredictable videos. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling; stimulus onsets were written to events.tsv.",
+  "description": "This dataset contains fNIRS recordings from 15 infants aged 5-7 months who viewed videos with temporally predictable or unpredictable visual sequences. It originates from a secondary analysis of data first reported by Baek et al. (2022), used to evaluate analytical approaches for background functional connectivity in infant fNIRS (OSF project 'Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches'). The source records give 33 or 34 infants for the original study (the participant spreadsheet lists 33), but only the 15 with a Homer .nirs file are included in this copy. The recordings were converted from Homer .nirs files to BIDS-NIRS (SNIRF) with three wavelengths (780, 805, 830 nm).",
+  "methods_description": "Continuous-wave fNIRS was recorded from infants during a visual predictability task (ShapeOrder) at wavelengths of 780, 805 and 830 nm. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling, and stimulus onsets were written to events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,7 +17,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "infant"
+      "term": "infants"
     },
     {
       "term": "functional connectivity"
@@ -83,5 +83,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "1dec7746f339c8d0ce3968df228a435ba02d89c608b524973c57a7b14b91be76"
+  "source_hash": "5bbd556f6072289fb5f411b67dfc71ced339a5f4f81649a5cd8839491b7f0b65"
 }
