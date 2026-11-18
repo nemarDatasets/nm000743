@@ -26,5 +26,6 @@
       "URL": "https://osf.io/zuprx"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.31234/osf.io/h5znx)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.31234/osf.io/h5znx).",
+  "Version": "1.0.9"
 }
