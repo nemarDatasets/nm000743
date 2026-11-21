@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS background functional connectivity during a visual predictability task in infants (Fiske and Emberson 2024)",
+  "Name": "Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -27,5 +27,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.31234/osf.io/h5znx).",
-  "Version": "1.0.10"
+  "Version": "1.0.10",
+  "EthicsApprovals": [
+    "Princeton University’s Institutional Review Board"
+  ]
 }
