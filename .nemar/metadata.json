@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS background functional connectivity during a visual predictability task in infants (Fiske and Emberson 2024)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from infants aged 5-7 months who viewed videos with temporally predictable or unpredictable visual sequences. It is a secondary analysis of data originally reported by Baek et al. (2022) and supports evaluation of background functional connectivity analysis approaches for infant fNIRS. This copy is converted to BIDS-NIRS (SNIRF) and contains 15 infants, about 1.9 hours of recordings in total, at three wavelengths (780, 805 and 830 nm).",
-  "methods_description": "Continuous-wave fNIRS was recorded at 780, 805 and 830 nm using a Shimadzu system while infants completed a visual predictability task (ShapeOrder). Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling. Stimulus onsets for the two conditions were written to events.tsv.",
+  "title": "Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches",
+  "description": "This dataset contains fNIRS recordings from infants aged 5-7 months who viewed videos with temporally predictable or unpredictable visual sequences. It is a secondary analysis of data originally reported by Baek et al. (2022), and was used to evaluate alternative analytical approaches for background functional connectivity in infant fNIRS data. This copy converts 15 Homer .nirs recordings to BIDS-NIRS (SNIRF) format.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu system at wavelengths of 780, 805 and 830 nm while infants watched predictable or unpredictable videos. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or cropping. Events come from the Homer stimulus onsets.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,15 +23,13 @@
       "term": "functional connectivity"
     },
     {
-      "term": "visual predictability"
-    },
-    {
       "term": "background functional connectivity"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "visual predictability"
+    },
+    {
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -81,7 +79,8 @@
     ".tsv",
     ".txt",
     ".xlsx",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "f500bdd8c2bccda95005e9b21bc697537b7090be687867dcd65a27c85ec7aede"
+  "source_hash": "a9994f84a0024f5827395aee723c050d055c3f7253e9dc472f9c3677762dbeee"
 }
