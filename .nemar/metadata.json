@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches",
-  "description": "This dataset contains fNIRS recordings from infants aged 5-7 months who viewed videos with temporally predictable or unpredictable visual sequences. It is a secondary analysis of data originally reported by Baek et al. (2022), and was used to evaluate alternative analytical approaches for background functional connectivity in infant fNIRS data. This copy converts 15 Homer .nirs recordings to BIDS-NIRS (SNIRF) format.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu system at wavelengths of 780, 805 and 830 nm while infants watched predictable or unpredictable videos. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or cropping. Events come from the Homer stimulus onsets.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from infants aged 5-7 months who viewed videos with temporally predictable or unpredictable structure. It is a BIDS-NIRS (SNIRF) conversion of a public OSF release supporting a secondary analysis of data originally reported by Baek et al. (2022). The data were used to evaluate alternative analytical approaches for estimating background functional connectivity in infant fNIRS. The copy contains 15 infants with Homer .nirs recordings, about 1.9 hours in total.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 780, 805 and 830 nm (Shimadzu system) while infants completed a visual task with predictable or unpredictable videos. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling, and stimulus onsets were written to events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,7 +29,9 @@
       "term": "visual predictability"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "Infant",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007223"
     }
   ],
   "related_identifiers": [
@@ -52,6 +54,11 @@
       "identifier": "https://nemar.org/dataset/nm000743",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1162/jocn_a_01828",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -82,5 +89,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "a9994f84a0024f5827395aee723c050d055c3f7253e9dc472f9c3677762dbeee"
+  "source_hash": "80bc81cd4bea1ea44dc904e0c8bb411953612a683fde26566e4cd56cff8307e0"
 }
