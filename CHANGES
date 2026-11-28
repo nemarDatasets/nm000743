@@ -1,3 +1,6 @@
+1.0.11
+  - README: Ethics section added (Princeton University IRB protocol 7211, confirmed by Lauren Emberson on 2026-11-26), matching EthicsApprovals in dataset_description.json; no data file changed.
+
 1.0.10
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
