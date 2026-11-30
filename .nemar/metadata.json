@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches",
-  "description": "Infant functional near-infrared spectroscopy (fNIRS) recordings from a secondary analysis of data originally reported by Baek et al. (2022), collected from 5-7-month-old infants viewing videos of temporally predictable or unpredictable stimuli. The dataset supports evaluation of alternative analytical approaches for estimating background functional connectivity in infant fNIRS data. This BIDS-NIRS copy contains 15 infants' Homer .nirs recordings converted to SNIRF.",
-  "methods_description": "fNIRS data were recorded at wavelengths of 780, 805 and 830 nm with a Shimadzu system while infants viewed a visual task with temporally predictable or unpredictable videos. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling, and stimulus onsets were stored as events.",
+  "description": "Infant functional near-infrared spectroscopy (fNIRS) recordings from 5-7-month-old infants who viewed videos of temporally predictable or unpredictable visual events. The data were originally collected for Baek et al. (2022) and reanalysed to evaluate alternative analytical approaches to background functional connectivity. This BIDS-NIRS copy contains Homer .nirs recordings converted to SNIRF for 15 infants, with continuous-wave intensity at three wavelengths and stimulus onset events.",
+  "methods_description": "fNIRS data were recorded with a Shimadzu system at 780, 805 and 830 nm while infants viewed videos of temporally predictable or unpredictable events. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,7 +29,9 @@
       "term": "visual predictability"
     },
     {
-      "term": "SNIRF"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -87,5 +89,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "677a04d0741fc5890b5b5d9adcb99ec9ce3b77155303ffb5032f8067f10dc718"
+  "source_hash": "44349b79c054b0e392b671d3e280064e1b18ddf7de39893e8cfdb665be6bba56"
 }
