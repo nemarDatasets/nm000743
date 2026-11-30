@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches",
-  "description": "Infant functional near-infrared spectroscopy (fNIRS) recordings from 5-7-month-old infants who viewed videos of temporally predictable or unpredictable visual events. The data were originally collected for Baek et al. (2022) and reanalysed to evaluate alternative analytical approaches to background functional connectivity. This BIDS-NIRS copy contains Homer .nirs recordings converted to SNIRF for 15 infants, with continuous-wave intensity at three wavelengths and stimulus onset events.",
-  "methods_description": "fNIRS data were recorded with a Shimadzu system at 780, 805 and 830 nm while infants viewed videos of temporally predictable or unpredictable events. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 15 infants aged about 5-7 months, converted to BIDS-NIRS (SNIRF) from a public OSF release. The data come from a secondary analysis of the visual task of Baek et al. (2022), in which videos were either temporally predictable or unpredictable. The release supports evaluation of alternative analytical approaches to background and task-based functional connectivity in infant fNIRS data.",
+  "methods_description": "Continuous-wave fNIRS recorded with a Shimadzu system at wavelengths of 780, 805 and 830 nm while infants viewed videos in a task with predictable or unpredictable conditions (task label ShapeOrder). Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling. The data contain 240 stimulus events across all runs.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,15 +23,13 @@
       "term": "functional connectivity"
     },
     {
-      "term": "background functional connectivity"
+      "term": "temporal predictability"
     },
     {
-      "term": "visual predictability"
+      "term": "visual task"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "frontoparietal network"
     }
   ],
   "related_identifiers": [
@@ -89,5 +87,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "44349b79c054b0e392b671d3e280064e1b18ddf7de39893e8cfdb665be6bba56"
+  "source_hash": "10f1c21cbf7642f3a3f995e0804205ff2e7115b5165c3a26032a44894bcda616"
 }
