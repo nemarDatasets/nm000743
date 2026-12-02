@@ -22,12 +22,12 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.17605/osf.io/zuprx",
+      "DOI": "10.17605/osf.io/zuprx",
       "URL": "https://osf.io/zuprx"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.31234/osf.io/h5znx).",
-  "Version": "1.0.13",
+  "Version": "1.0.14",
   "EthicsApprovals": [
     "Princeton University Institutional Review Board, Protocol #7211 (confirmed by Prof. Lauren Emberson, 2026-11-26; Baek et al., 2022, doi:10.1162/jocn_a_01828)"
   ]

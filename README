@@ -8,6 +8,11 @@ Associated preprint: Fiske and Emberson (2024). Pushing the Boundaries of Backgr
 
 This project seeks to undertake a secondary analysis of data reported by Baek et al. (2022) in the Journal of Cognitive Neuroscience. The dataset consists of fNIRS data collected from 34 infants (5 – 7 months) whilst they completed a visual task where videos of temporally predictable or [...]
 
+
+## Citation and contact
+
+Emberson, Lauren, Fiske, Abigail. "Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches". https://osf.io/zuprx. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: osf (osf:zuprx)
@@ -21,6 +26,17 @@ This project seeks to undertake a secondary analysis of data reported by Baek et
 ## Ethics
 
 - Princeton University Institutional Review Board, protocol 7211. Source: Lauren Emberson (co-creator of the source record), personal communication, 2026-11-26: "That was approved back at Princeton University, the protocol was 7211." The recordings were collected for Baek et al. (2022), doi:10.1162/jocn_a_01828.
+
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: Princeton University Institutional Review Board, Protocol #7211 (confirmed by Prof. Lauren Emberson, 2026-11-26; Baek et al., 2022, doi:10.1162/jocn_a_01828).
+
+
+## At a glance
+
+- 15 participant(s); 15 SNIRF recording(s); task(s): ShapeOrder; device (sidecar): Shimadzu; sampling 13.3333 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
@@ -63,7 +79,7 @@ This project seeks to undertake a secondary analysis of data reported by Baek et
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/osf_zuprx/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/osf_zuprx/: the original release files original data archive (auxiliary document/image files removed) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
