@@ -1,3 +1,9 @@
+1.0.15 2026-12-06
+  - version and CHANGES history refreshed; release re-verified (validator, identifier screen, licence check, CI) with no data change.
+  - reworded 2 stale Name-change line(s) in CHANGES that named titles other than the current Name.
+  - removed 1 README sentence(s) that claim archives/documents are shipped although none is tracked.
+  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+
 1.0.14 2026-12-02
   - Omitted redundant source archive Data-20240325T100917Z-001.zip (contained macOS .DS_Store files; remains available on OSF).
   - normalized SourceDatasets DOI to bare identifier.
@@ -37,7 +43,7 @@
   - Documented source-inherited out-of-range samples of two recordings in Known issues; signal data were not changed
 
 1.0.5 2026-11-14
-  - Name changed to "fNIRS background functional connectivity during a visual predictability task in infants (Fiske and Emberson 2024)"; README title updated to match.
+  - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS background functional connectivity during a visual predictability task in infants (Fiske and Emberson 2024).
   - GeneratedBy CodeURL now points to the conversion code in code/.
   - Citation line with the publication year added to the README.
 
@@ -58,7 +64,7 @@
   - code/ added: the conversion code with run.sh to reproduce the conversion, and review reports.
   - code/qc/ added: QC results (unit and channel-layout checks).
   - code/processing/ added: one-command fNIRS processing (config.py, fnirs_pipeline.py).
-  - Name changed to "Infant fNIRS background functional connectivity (Fiske and Emberson 2024)"; README title updated to match.
+  - Intermediate title in an earlier revision, since superseded by the current Name: Infant fNIRS background functional connectivity (Fiske and Emberson 2024).
   - CHANGES added.
 
 1.0.0 2026-11-05
