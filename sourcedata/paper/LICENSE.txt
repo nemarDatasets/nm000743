@@ -1,6 +1,0 @@
-Repository record: Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches
-DOI: https://doi.org/10.17605/osf.io/zuprx
-Journal / year: n/a 2024
-File: 10.17605_osf.io_zuprx.txt: plain text of the copy at https://api.datacite.org/dois/10.17605%2Fosf.io%2Fzuprx (n/a); spans flagged by the privacy screen replaced by "[screened]".
-Text licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: text/nm000743.meta.json (licence_of_this_copy); text record text/nm000743.txt; retrieved 2026-11-08T15:44:24Z.
-Please cite the repository record; the licence terms above apply to these files.

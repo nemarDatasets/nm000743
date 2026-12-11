@@ -94,7 +94,7 @@
  "size_gb": "2.23",
  "checksums_available": "yes",
  "checksums_src": "repository checksums verified for 142 files at download",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/osf/zuprx",
+ "local_path": "<workspace>",
  "mirrors": "osf:4ugrc (decide-loop duplicate); osf:h5znx (decide-loop duplicate); 10.17605/osf.io/4ugrc (DataCite related)",
  "flags": "none",
  "notes": "none",

@@ -10,7 +10,8 @@
   "ReferencesAndLinks": [
     "https://doi.org/10.17605/osf.io/zuprx",
     "https://osf.io/zuprx",
-    "https://doi.org/10.31234/osf.io/h5znx"
+    "https://doi.org/10.31234/osf.io/h5znx",
+    "https://doi.org/10.1162/jocn_a_01828"
   ],
   "GeneratedBy": [
     {
@@ -23,12 +24,13 @@
   "SourceDatasets": [
     {
       "DOI": "10.17605/osf.io/zuprx",
-      "URL": "https://osf.io/zuprx"
+      "URL": "https://osf.io/zuprx",
+      "Version": "2025-07-15"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.31234/osf.io/h5znx).",
-  "Version": "1.0.15",
+  "HowToAcknowledge": "Please cite the original upstream dataset (\"Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches\", https://doi.org/10.17605/osf.io/zuprx, Version 2025-07-15) and the associated publication (https://doi.org/10.31234/osf.io/h5znx).",
+  "Version": "1.0.16",
   "EthicsApprovals": [
-    "Princeton University Institutional Review Board, Protocol #7211 (confirmed by Prof. Lauren Emberson, 2026-11-26; Baek et al., 2022, doi:10.1162/jocn_a_01828)"
+    "Princeton University Institutional Review Board (Protocol #7211; author confirmation from creator Lauren Emberson, 2026-11-26: \"That was approved back at Princeton University, the protocol was 7211.\")"
   ]
 }

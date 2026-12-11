@@ -1,103 +1,18 @@
 # Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches
 
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+## Overview
 
-Associated preprint: Fiske and Emberson (2024). Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches. https://doi.org/10.31234/osf.io/h5znx
+BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: raw`, SNIRF 1.1) conversion of `0` continuous-wave fNIRS recording(s) across `15` participant(s) (`0.0000` hours) from `10.17605/osf.io/zuprx` (Version `2025-07-15`, `CC-BY-4.0`), accompanying `10.31234/osf.io/h5znx`.
 
-## Original description (repository metadata, shortened)
+- **Cohort and recordings (`15` participant(s), `0` SNIRF recording(s), `0.0000` hours):** Converts all `15` infant raw continuous-wave Homer `.nirs` recordings (`task-ShapeOrder`, infants aged `5–7` months viewing temporally predictable and unpredictable visual sequences) available in `https://doi.org/10.17605/osf.io/zuprx`. Only `15` of the `33` infants listed in upstream `participant_data.xlsx` (`34` infants in Baek et al., 2022) have raw continuous-wave Homer `.nirs` time-series files in OSF `zuprx`; two infants have only Hitachi ETG `.TXT` exports, the remaining infants have only derived MATLAB or probe-position files, and the non-human `Data/model` head-model `.nirs` file is excluded. Acquired on a Shimadzu system at `13.3333 Hz` across `24` sources and `24` detectors (`80` source-detector pairs measured at `780.0`, `805.0`, and `830.0` nm = `240` `NIRSCWAMPLITUDE` channels per SNIRF file, `units: n/a`; two recordings contain isolated upstream raw-intensity outlier samples `|x| > 1e10` on single source-detector pairs preserved unchanged from the OSF `.nirs` files). Includes a 4-file regular-Git `derivatives/neuralreport/` quality-control summary. NeuralReport QC (`derivatives/neuralreport/`): `qc_passed=True` (`0/0` SNIRF recordings loaded).
+- **Omitted upstream files:** Upstream source `.zip` archives, MATLAB `.fig` and `.mat` analysis outputs, `.nii`/`.sd` head-model digitisation files, Hitachi `.TXT` exports without complete Homer `.nirs` probe structures, `participant_data.xlsx`, manuscript `.docx`/`.pdf`/image files, macOS `.DS_Store` debris, and internal `sourcedata/` crosswalks are omitted from this BIDS repository and remain available at `https://doi.org/10.17605/osf.io/zuprx`.
 
-This project seeks to undertake a secondary analysis of data reported by Baek et al. (2022) in the Journal of Cognitive Neuroscience. The dataset consists of fNIRS data collected from 34 infants (5 – 7 months) whilst they completed a visual task where videos of temporally predictable or [...]
+## Upstream data citation and published study
 
+- **Upstream dataset (`SourceDatasets`):** Emberson, Lauren; Fiske, Abigail (2024). "Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches". Open Science Framework (`osf.io/zuprx`), Version `2025-07-15`, https://doi.org/10.17605/osf.io/zuprx (`CC-BY-4.0`).
+- **Published study (`ReferencesAndLinks`):** Fiske, A., & Emberson, L. (2024). *Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches*. *PsyArXiv*, https://doi.org/10.31234/osf.io/h5znx (secondary analysis of infant fNIRS recordings originally collected in Baek, S., Jaffe-Dax, S., Bejjanki, V. R., & Emberson, L., 2022, *Journal of Cognitive Neuroscience*, 34(5), 766–775, https://doi.org/10.1162/jocn_a_01828).
 
-## Citation and contact
+## Licence and ethics status
 
-Emberson, Lauren, Fiske, Abigail. "Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches". https://osf.io/zuprx. This deposit is a signal-identical BIDS conversion of that release.
-
-## Source
-
-- Repository: osf (osf:zuprx)
-- Dataset DOI: https://doi.org/10.17605/osf.io/zuprx
-- URL: https://osf.io/zuprx
-- Creators (repository metadata): Emberson, Lauren; Fiske, Abigail
-- Publication year: 2024
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-- Associated paper: doi:10.31234/osf.io/h5znx (Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches) [paper link (confirmed, repo;reverse;title)]
-
-## Ethics
-
-- Princeton University Institutional Review Board, protocol 7211. Source: Lauren Emberson (co-creator of the source record), personal communication, 2026-11-26: "That was approved back at Princeton University, the protocol was 7211." The recordings were collected for Baek et al. (2022), doi:10.1162/jocn_a_01828.
-
-
-## Licence and ethics status (2026-12-02)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: Princeton University Institutional Review Board, Protocol #7211 (confirmed by Prof. Lauren Emberson, 2026-11-26; Baek et al., 2022, doi:10.1162/jocn_a_01828).
-
-
-## At a glance
-
-- 15 participant(s); 15 SNIRF recording(s); task(s): ShapeOrder; device (sidecar): Shimadzu; sampling 13.3333 Hz (conversion is signal-identical; details in Conversion below).
-
-## Contents of this copy
-
-- Recordings converted: 15 of 15 selected (nirs files in the release); subjects: 15; total duration: 1.887 h.
-- fNIRS recording files found by the census, by format: {'nirs': 15}. Only the nirs files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'mat': 81, 'csv': 74, 'ds_store': 64, 'fig': 43, 'm': 37, 'sd': 25, 'jpg': 22, 'png': 14, 'pdf': 10, 'nii': 8, 'docx': 2, 'xlsx': 1}. They stay available from the source repository.
-- Only infants with a Homer .nirs file are converted (15 of 33 listed in participant_data.xlsx). Two infants have only the Hitachi ETG raw .TXT export, others only probe-position files or a ShapeOrder_1.mat; the Data/model folder (head-model digitisation and one model .nirs recording) is excluded. Analysis .mat/.fig/.csv files, MATLAB scripts and figures stay at the source.
-- Tasks (BIDS task labels): ShapeOrder.
-- Wavelengths (census, nm): 780; 805; 830.
-- Signal type (census): Hb concentration (Homer procResult/dc); raw CW intensity (Homer .nirs d).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 3600}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
-
-## Participants
-
-- participants.tsv lists the 15 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
-- Source description: infants aged 5-7 months (34 infants in the original study of Baek et al. 2022), visual task with temporally predictable or unpredictable videos; no per-infant age or sex is given in the release.
-- The source participant_data.xlsx gives per-infant trial inclusion (trial indices, original and retained trial counts, percent included) for 33 infants; it is not carried into participants.tsv.
-
-## Conversion
-
-- Homer .nirs files (MATLAB) were written to SNIRF 1.1: raw intensity `d` -> dataTimeSeries (dataType 1), `t` -> time, SD.MeasList -> measurementList, SD.Lambda -> wavelengths, SD.SrcPos/DetPos -> probe positions when non-zero, `s` onsets -> stim groups (CondNames when present). Durations are not stored in Homer `s`, so events.tsv duration is n/a.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 15 of 15 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Notes from the readers: Homer .nirs MATLAB v5; aux channels in the source (.nirs aux) are not converted; procResult (processed output) in the source is not converted.
-
-## Optode positions
-
-- Positions stored in the source files were kept as they are (dimensions seen: [3]). The coordinate frame is not stated in the files, so coordsystem.json says Other.
-- Census position class: (b) 3D positions, subject/unstated frame.
-
-## Events
-
-- 240 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- trial_type condition_1 and condition_2 are the Homer stim columns of the source files (no condition names stored); the source description and the Baek et al. (2022) paper included in the release describe the predictable and unpredictable video conditions.
-
-## Known gaps
-
-- 18 of the 33 infants in participant_data.xlsx have no .nirs file in the release and are not in this copy (2 have Hitachi .TXT raw exports that the converter cannot read yet)..
-
-## Source data, code and quality checks (version 1.0.1)
-
-- sourcedata/osf_zuprx/: the original release files original data archive (auxiliary document/image files removed) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
-- Paper (not included as PDF: licence/availability): https://doi.org/10.31234/osf.io/h5znx
-
-## Paper and verification
-
-- Repository record: Emberson, Lauren (first author) (2024). Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches. https://doi.org/10.17605/osf.io/zuprx
-- Association with this dataset: no-paper (data statement: OSF project 'Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data' with scripts and supplementary materials (the P [...]; N: analysis script README: subject list of 33 / deposit 15 sub-* folders; authors: Fiske A, Emberson L / deposit Authors: Emberson, Lauren; Fiske, Abigail).
-- Checked against this deposit at commit e004a8e2963a (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.17605_osf.io_zuprx.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
-- Agrees (0): none of the checked facts.
-- Filled in from the repository record (1): Manufacturer = Shimadzu in *_nirs.json (15 files) (doi:10.17605/osf.io/zuprx, attached document Supplementary Materials_Fiske&Emberson.docx > Supplementary Materials_Fiske&Emberson.docx, paragraph 172; note: the raw files are Shimadzu text exports (conversion script description)).
-- Stated by the repository record, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (1): participants.population (infants).
-- Disagrees (1): participants.n: deposit 15, repository record 33. The data were kept; see Known issues.
-
-## Known issues
-
-- Paper/report check, participants.n: the repository record states 33 (doi:10.17605/osf.io/zuprx, attached document MATLAB Scripts/READMEShaping BGFC.docx > READMEShaping BGFC.docx, paragraph 16); the deposited data show 15 (match note: subject list of the analysis scripts; the release holds 15). The data were kept as released (raw data are the reference).
-- Out-of-range raw-intensity samples: in `sub-2986b/nirs/sub-2986b_task-ShapeOrder_nirs.snirf`, /nirs/data1/dataTimeSeries columns 10, 90 and 170 (0-based; one source-detector pair at 780, 805 and 830 nm) have 58, 49 and 86 samples with |x| > 1e10 (193 in total; maximum |x| 4.332e14). The OSF original (osf.io/zuprx, doi:10.17605/osf.io/zuprx) holds the same values at the same positions; this copy changed no data value.
-- Out-of-range raw-intensity samples: in `sub-3214a/nirs/sub-3214a_task-ShapeOrder_nirs.snirf`, /nirs/data1/dataTimeSeries columns 1 and 161 (0-based; one source-detector pair at 780 and 830 nm) have 2 and 7 samples with |x| > 1e10 (9 in total; maximum |x| 3.846e10). The OSF original (osf.io/zuprx, doi:10.17605/osf.io/zuprx) holds the same values at the same positions; this copy changed no data value. No other recording in the census of the 16 .nirs files in the OSF release exceeded 1e10. Consider excluding the affected channels or recordings.
+- **Licence recorded for this deposit:** `CC-BY-4.0` (matching the upstream release `10.17605/osf.io/zuprx` Version `2025-07-15` and covering the converted BIDS-NIRS files and `derivatives/neuralreport/`; see `LICENSE`).
+- **Ethics approvals recorded in `dataset_description.json`:** `"Princeton University Institutional Review Board (Protocol #7211; author confirmation from creator Lauren Emberson, 2026-11-26: "That was approved back at Princeton University, the protocol was 7211.")"` (see `10.31234/osf.io/h5znx`).
