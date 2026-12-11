@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-11T06:23:11+00:00",
+  "generated_at": "2026-12-11T06:26:41+00:00",
   "dataset_id": "nm000743",
   "dataset_title": "Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches",
   "modality": "fnirs",
@@ -206,7 +206,7 @@
       "study": "BidsFnirs",
       "task": "Other",
       "device": "fNIRS",
-      "report": "bidsfnirs/bidsfnirs_light_20261211T062305Z_validation.html",
+      "report": "bidsfnirs/bidsfnirs_light_20261211T062635Z_validation.html",
       "snapshot_key": "bidsfnirs_light",
       "figures": {},
       "primary": null,
@@ -224,30 +224,30 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "222ecaee20d95174",
+      "cache_root": "24e4066905a2d40a",
       "complete": true
     },
-    "generated_at": "2026-12-11T06:23:05+00:00",
-    "invocation_id": "771c25b333474ddd8f80e07e8cbb7ee1",
+    "generated_at": "2026-12-11T06:26:35+00:00",
+    "invocation_id": "02848d4b6c6240dab6f82275de03e230",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.0002750479616224766,
-        "overview": 0.0007637250237166882,
-        "data_volume": 0.0018845158629119396,
-        "study_overview": 0.26153835002332926,
-        "sensor3d": 0.0001314212568104267,
-        "events": 0.0063253529369831085,
-        "evoked": 4.297122359275818e-06,
-        "decoding": 1.9310973584651947e-06,
-        "drop_grid": 2.3082830011844635e-06,
-        "encoding": 2.451706677675247e-06,
-        "connectivity": 1.4067627489566803e-06,
-        "config": 0.00524329487234354,
-        "runtime": 0.00012884102761745453
+        "verdict": 0.0002820342779159546,
+        "overview": 0.0007615983486175537,
+        "data_volume": 0.0020096898078918457,
+        "study_overview": 0.3183070123195648,
+        "sensor3d": 0.00018346309661865234,
+        "events": 0.03199642896652222,
+        "evoked": 5.0514936447143555e-06,
+        "decoding": 2.3096799850463867e-06,
+        "drop_grid": 2.8759241104125977e-06,
+        "encoding": 2.8461217880249023e-06,
+        "connectivity": 1.862645149230957e-06,
+        "config": 0.006683915853500366,
+        "runtime": 0.0001624077558517456
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -255,7 +255,7 @@
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-11T06:23:05+00:00",
+      "recorded_at": "2026-12-11T06:26:35+00:00",
       "context": {
         "study": "BidsFnirs",
         "task": null,
@@ -263,19 +263,19 @@
         "cluster": "auto",
         "analysis": "fc8fb4dca69ab045637754c48f7991ed0c531f1d47f40843681b5c92c72b42e8"
       },
-      "total_s": 1.066976203583181,
-      "accounted_s": 0.9513069428503513,
-      "overhead_s": 0.11566926073282957,
+      "total_s": 1.1493028849363327,
+      "accounted_s": 1.0205579698085785,
+      "overhead_s": 0.1287449151277542,
       "phases": {
-        "events loading (Study.run)": 0.5560280419886112,
-        "events url map": 0.00732348021119833,
-        "figures build": 0.0016807112842798233,
-        "verdict": 0.00020549213513731956,
-        "report + figures": 0.38606921723112464
+        "events loading (Study.run)": 0.5839557349681854,
+        "events url map": 0.011879727244377136,
+        "figures build": 0.002849295735359192,
+        "verdict": 0.000357702374458313,
+        "report + figures": 0.4215155094861984
       },
       "steps": {}
     },
-    "single_file_report": "bidsfnirs/bidsfnirs_light_20261211T062305Z_validation.single.html"
+    "single_file_report": "bidsfnirs/bidsfnirs_light_20261211T062635Z_validation.single.html"
   },
   "failures": []
 }
