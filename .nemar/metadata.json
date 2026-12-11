@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Pushing the Boundaries of Background Functional Connectivity for Infant fNIRS Data: Evaluating Alternative Analytical Approaches",
-  "description": "This dataset is a BIDS-NIRS conversion of continuous-wave fNIRS recordings from 15 infants aged 5-7 months who viewed temporally predictable and unpredictable visual sequences. The recordings were originally collected for a study of cortical activity and functional connectivity in infants. They were reanalyzed to evaluate alternative analytical approaches to background and task-based functional connectivity in infant fNIRS data.",
-  "methods_description": "Continuous-wave fNIRS data were acquired on a Shimadzu system at 13.33 Hz with 24 sources and 24 detectors (80 source-detector pairs) at 780, 805, and 830 nm. Infants viewed temporally predictable and unpredictable visual sequences (task-ShapeOrder). Raw Homer .nirs files were converted to SNIRF and organized in BIDS, with a NeuralReport quality-control summary.",
+  "description": "Continuous-wave fNIRS recordings from 15 infants aged 5-7 months who viewed temporally predictable and unpredictable visual sequences (ShapeOrder task). The data are a BIDS-NIRS conversion of an OSF release and support evaluation of alternative analytical approaches for background and task-based functional connectivity in infant fNIRS. Recordings were acquired on a Shimadzu system and are a subset of the infants originally reported in Baek et al. (2022).",
+  "methods_description": "fNIRS was acquired on a Shimadzu continuous-wave system at 13.33 Hz with 24 sources and 24 detectors (80 source-detector pairs) at 780, 805, and 830 nm, giving 240 channels per recording. Infants aged 5-7 months viewed temporally predictable and unpredictable visual sequences. Raw Homer .nirs files were converted to SNIRF and BIDS-NIRS, and a NeuralReport quality-control summary was included.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,21 +17,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional connectivity"
+      "term": "infant"
     },
     {
-      "term": "infant"
+      "term": "functional connectivity"
     },
     {
       "term": "temporal predictability"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "visual perception"
     },
     {
-      "term": "visual sequence processing"
+      "term": "Infant",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007223"
     }
   ],
   "related_identifiers": [
@@ -80,5 +80,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "f3ccfba173e95def9f23c809b94dac4962942a8390455edc7d9adb8d5d3fc32c"
+  "source_hash": "17a8bd34648646f17854e429c1a6f02738b93428875109fa166def16bda46f29"
 }
