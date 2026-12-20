@@ -22,4 +22,4 @@ BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: raw`, SNIRF 1.1) conversion of `15` cont
 - Root files: `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-ShapeOrder_events.json`.
 - `sub-*/nirs/`: 15 infant subject directories (`sub-2342b` through `sub-911c`) containing 15 continuous-wave SNIRF recordings (`*_task-ShapeOrder_nirs.snirf`, 240 channels at 13.3333 Hz / 13.33 Hz) with per-file `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
 - `code/`: BIDS conversion, processing, and QC scripts (`conversion/`, `processing/`, `qc/`, `README`, `summary.json`).
-- `derivatives/neuralreport/`: 4-file NeuralReport quality-control summary (`report.html`, `summary.json`, `qc_metrics.tsv`, `index.json`).
+- `derivatives/neuralreport/`: 4-file NeuralReport quality-control summary (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
