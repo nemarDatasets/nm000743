@@ -23,3 +23,7 @@ BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: raw`, SNIRF 1.1) conversion of `15` cont
 - `sub-*/nirs/`: 15 infant subject directories (`sub-2342b` through `sub-911c`) containing 15 continuous-wave SNIRF recordings (`*_task-ShapeOrder_nirs.snirf`, 240 channels at 13.3333 Hz / 13.33 Hz) with per-file `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
 - `code/`: BIDS conversion, processing, and QC scripts (`conversion/`, `processing/`, `qc/`, `README`, `summary.json`).
 - `derivatives/neuralreport/`: 4-file NeuralReport quality-control summary (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
+
+## Provenance and File Inventory
+
+The current `HEAD` revision contains 15 hydrated Shimadzu SNIRF recordings (`0` unhydrated, `0` zero-signal channels marked `good`), and zero `.zip`, image, document, `.mat`, `.sd`, or `.nirs` files outside `derivatives/neuralreport/report.html`. Source deposit: OSF `https://osf.io/zuprx` (`CC-BY-4.0`, Princeton University IRB `#7211`). Any `image-or-document-file`, `tooling-debris`, or `ZIP` entries in prior screen reports refer strictly to earlier removed commits.

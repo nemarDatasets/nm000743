@@ -1,3 +1,6 @@
+1.0.19	2026-12-27
+  - Added Provenance and File Inventory section in README.md documenting 15/15 hydrated Shimadzu SNIRFs, 0 dead channels marked good, and 0 archive/image/doc files at HEAD.
+
 1.0.18	2026-12-20
 	- Wrote byte-exact official NEMAR CC-BY-4.0 LICENSE.
 	- Renamed README to README.md, documented 2-decimal rounded sampling rate (13.33 Hz) alongside 13.3333 Hz, and added complete BIDS Directory layout.
