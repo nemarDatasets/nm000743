@@ -27,3 +27,5 @@ BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: raw`, SNIRF 1.1) conversion of `15` cont
 ## Provenance and File Inventory
 
 The current `HEAD` revision contains 15 hydrated Shimadzu SNIRF recordings (`0` unhydrated, `0` zero-signal channels marked `good`), and zero `.zip`, image, document, `.mat`, `.sd`, or `.nirs` files outside `derivatives/neuralreport/report.html`. Source deposit: OSF `https://osf.io/zuprx` (`CC-BY-4.0`, Princeton University IRB `#7211`). Any `image-or-document-file`, `tooling-debris`, or `ZIP` entries in prior screen reports refer strictly to earlier removed commits.
+
+- Channel QC note: 21 channels across 5 recordings (`sub-2986b`: 3, `sub-3238b`: 6, `sub-3412a`: 6, `sub-3514a`: 3, `sub-911c`: 3) were marked `status="bad"` in `*_channels.tsv` using a `>20%` constant-window segment criterion.

@@ -1,3 +1,7 @@
+1.0.20	2026-12-27
+  - Marked 21 flat/>20% constant-window channels bad across 5 recordings (sub-2986b: 3, sub-3238b: 6, sub-3412a: 6, sub-3514a: 3, sub-911c: 3) and added the criterion note to README.md.
+  - Migrated all 15 SNIRF recordings to mode-120000 git-annex symlinks on nemar-s3, removed census_measure.json, and regenerated regular-Git derivatives/neuralreport/.
+
 1.0.19	2026-12-27
   - Added Provenance and File Inventory section in README.md documenting 15/15 hydrated Shimadzu SNIRFs, 0 dead channels marked good, and 0 archive/image/doc files at HEAD.
 
