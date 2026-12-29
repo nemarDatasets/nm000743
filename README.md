@@ -26,6 +26,8 @@ BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: raw`, SNIRF 1.1) conversion of `15` cont
 
 ## Provenance and File Inventory
 
-The current `HEAD` revision contains 15 hydrated Shimadzu SNIRF recordings (`0` unhydrated, `0` zero-signal channels marked `good`), and zero `.zip`, image, document, `.mat`, `.sd`, or `.nirs` files outside `derivatives/neuralreport/report.html`. Source deposit: OSF `https://osf.io/zuprx` (`CC-BY-4.0`, Princeton University IRB `#7211`). Any `image-or-document-file`, `tooling-debris`, or `ZIP` entries in prior screen reports refer strictly to earlier removed commits.
+The dataset holds 15 SNIRF recordings from the OSF release `https://osf.io/zuprx` (`CC-BY-4.0`, Princeton University IRB `#7211`). Archives, images, documents and MATLAB files of the release are not included.
 
 - Channel QC note: 21 channels across 5 recordings (`sub-2986b`: 3, `sub-3238b`: 6, `sub-3412a`: 6, `sub-3514a`: 3, `sub-911c`: 3) were marked `status="bad"` in `*_channels.tsv` using a `>20%` constant-window segment criterion.
+- Four more channels are marked `bad` in `sub-3412a`: `S1_D9` and `S15_D11` at 805 and 830 nm receive practically no light for more than half of the recording. The signals are unchanged.
+- Five channels stay `good` but receive less than 1% of the typical light for at least half of the recording: `S1_D2` at 780, 805 and 830 nm in `sub-3285a` and `S4_D21` at 780 and 830 nm in `sub-3514a`. A heartbeat cannot be tested reliably there. Check them before use.
